@@ -38,7 +38,7 @@ function BenefitItems() {
 function Hero() {
     const { isAuthenticated, loading } = useAuth();
   return (
-    <section className="relative overflow-hidden bg-horizon-900">
+    <section className="relative flex min-h-[calc(100vh-4rem)] items-center overflow-hidden bg-horizon-900">
       {/*
        * Background photo fills the entire hero (not a boxed-in image).
        * object-position is tuned per breakpoint so the airplane stays in
